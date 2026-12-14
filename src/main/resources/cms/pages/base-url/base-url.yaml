@@ -1,0 +1,6 @@
+kind: "Page"
+title: "base url"
+description: "page with 'base' tag that points to a foreign domain"
+form: []
+regions:
+- "main"
