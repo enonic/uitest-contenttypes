@@ -1,6 +1,6 @@
 [versions]
 thymeleaf = "3.0.1"
-mustache = "3.0.0"
+mustache = "3.1.0"
 
 [libraries]
 thymeleaf = { module = "com.enonic.lib:lib-thymeleaf", version.ref = "thymeleaf" }
