@@ -1,5 +1,5 @@
 [versions]
-thymeleaf = "3.0.1"
+thymeleaf = "3.1.0"
 mustache = "3.1.0"
 
 [libraries]
